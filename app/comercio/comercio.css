@@ -1,0 +1,55 @@
+.vitrine .cta.green { background: var(--green); }
+.vitrine .c-link { font-weight: 700; padding: 10px 14px; }
+.vitrine .c-sp { flex: 1; }
+.vitrine .c-nav { display: flex; gap: 30px; margin-left: 18px; font-weight: 700; font-size: 15px; }
+.vitrine .c-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; flex-wrap: wrap; padding-top: 48px; }
+.vitrine .c-head h1 { margin: 0; font-size: clamp(34px, 5vw, 52px); }
+.vitrine .c-head p { margin: 0; max-width: 340px; text-align: right; color: var(--muted); font-size: 17px; }
+.vitrine .c-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; margin-top: 28px; }
+.vitrine .c-card { position: relative; background: var(--card); border-radius: 30px; overflow: hidden; box-shadow: 0 8px 26px rgba(60,40,10,.10); display: flex; flex-direction: column; }
+.vitrine .c-photo { height: 224px; display: grid; place-items: center; font-size: 84px; }
+.vitrine .c-icon { position: absolute; top: 196px; left: 20px; width: 56px; height: 56px; border-radius: 50%; background: #fff; display: grid; place-items: center; font-size: 26px; box-shadow: 0 4px 12px rgba(60,40,10,.18); }
+.vitrine .c-body { padding: 44px 20px 22px; display: flex; flex-direction: column; flex: 1; }
+.vitrine .c-body h2 { margin: 0 0 8px; font-size: 22px; }
+.vitrine .c-body p { margin: 0 0 18px; color: var(--muted); line-height: 1.6; }
+.vitrine .c-more { margin-top: auto; color: var(--red); font-weight: 700; }
+.vitrine .c-safe { display: flex; align-items: center; gap: 16px; background: var(--green-soft); border: 1px solid #cfe2d6; border-radius: 30px; padding: 16px 20px; margin-top: 26px; font-weight: 700; }
+.vitrine .c-safe b { width: 44px; height: 44px; flex: none; border-radius: 50%; background: var(--green); display: grid; place-items: center; }
+.vitrine .c-faq { display: grid; grid-template-columns: 1fr 1.5fr; gap: 40px; margin-top: 90px; align-items: start; }
+.vitrine .c-faq-intro { background: linear-gradient(160deg, #1b5a43, #0b3d2d); color: #fff; border-radius: 34px; padding: 70px 36px; text-align: center; min-height: 454px; }
+.vitrine .c-q { display: grid; place-items: center; width: 72px; height: 72px; margin: 0 auto 20px; border-radius: 50%; background: var(--yellow); color: #0b3d2d; font-size: 40px; font-weight: 800; }
+.vitrine .c-faq-intro h2 { margin: 0 0 14px; font-size: clamp(34px, 4vw, 46px); line-height: 1.05; letter-spacing: -.03em; }
+.vitrine .c-faq-intro p { margin: 0; color: #d5e6dd; line-height: 1.5; }
+.vitrine .c-faq-list { display: grid; gap: 10px; }
+.vitrine .c-faq-list details { background: var(--card); border-radius: 22px; box-shadow: 0 2px 8px rgba(60,40,10,.06); }
+.vitrine .c-faq-list summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 18px 20px; font-weight: 700; }
+.vitrine .c-faq-list summary::-webkit-details-marker { display: none; }
+.vitrine .c-faq-list summary i { width: 32px; height: 32px; flex: none; border-radius: 50%; background: var(--green-soft); color: var(--green); display: grid; place-items: center; font-style: normal; transition: transform .2s; }
+.vitrine .c-faq-list details[open] summary i { transform: rotate(180deg); }
+.vitrine .c-faq-list details p { margin: 0; padding: 0 20px 20px; color: var(--muted); line-height: 1.6; }
+.vitrine .c-final { display: grid; grid-template-columns: 1.2fr 1fr; gap: 30px; align-items: center; margin-top: 70px; background: linear-gradient(160deg, #1b5a43, #0b3d2d); color: #fff; border-radius: 40px; padding: 56px; }
+.vitrine .c-final h2 { margin: 0 0 16px; font-size: clamp(34px, 4.4vw, 50px); line-height: 1.05; letter-spacing: -.03em; max-width: 520px; }
+.vitrine .c-final p { margin: 0 0 18px; max-width: 440px; line-height: 1.5; }
+.vitrine .c-final ul { list-style: none; margin: 0 0 26px; padding: 0; display: grid; gap: 12px; font-weight: 700; }
+.vitrine .c-final li::before { content: "✓"; display: inline-grid; place-items: center; width: 24px; height: 24px; margin-right: 10px; border-radius: 50%; background: var(--yellow); color: #0b3d2d; font-size: 13px; }
+.vitrine .c-btns { display: flex; gap: 14px; flex-wrap: wrap; }
+.vitrine .c-primary, .vitrine .c-outline { display: inline-flex; align-items: center; padding: 16px 26px; border-radius: 30px; font-weight: 700; }
+.vitrine .c-primary { background: var(--red); color: #fff; }
+.vitrine .c-outline { border: 2px solid #fff; color: #fff; }
+.vitrine .c-demo { position: relative; display: grid; place-items: center; min-height: 280px; }
+.vitrine .c-pin { position: absolute; top: 0; right: 14%; font-size: 54px; z-index: 2; }
+.vitrine .c-ticket { width: min(320px, 100%); background: #fff; color: #14231d; border-radius: 22px; overflow: hidden; transform: rotate(-5deg); box-shadow: 0 18px 40px rgba(0,0,0,.35); }
+.vitrine .c-ph { position: relative; height: 150px; background: linear-gradient(135deg, #d9a874, #e9e4d8); display: grid; place-items: center; font-size: 70px; }
+.vitrine .c-ph em { position: absolute; top: 12px; left: 12px; font-style: normal; font-size: 12px; font-weight: 700; background: var(--yellow); border-radius: 14px; padding: 5px 12px; }
+.vitrine .c-tx { padding: 14px 18px 18px; display: grid; gap: 4px; }
+.vitrine .c-tx small { color: var(--red); font-weight: 800; font-size: 11px; letter-spacing: .06em; }
+.vitrine .c-tx strong { font-weight: 700; }
+.vitrine .c-tx b { font-size: 22px; font-weight: 800; }
+@media (max-width: 1000px) {
+  .vitrine .c-nav { display: none; }
+  .vitrine .c-cards { grid-template-columns: 1fr; }
+  .vitrine .c-faq { grid-template-columns: 1fr; margin-top: 56px; }
+  .vitrine .c-faq-intro { min-height: 0; padding: 44px 24px; }
+  .vitrine .c-final { grid-template-columns: 1fr; padding: 36px 24px; border-radius: 30px; }
+  .vitrine .c-head p { text-align: left; }
+}
